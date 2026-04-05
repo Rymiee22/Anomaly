@@ -1,0 +1,2 @@
+pixil-frame-0.png: Welcome to Anomaly!
+join pixil-frame-0.png left [animation="Bounce In" wait="true"]

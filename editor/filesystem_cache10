@@ -1,0 +1,130 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1775426954
+bullets.gd::GDScript::7756403387130176308::1775426868::0::1::::<>Node2D<><>0<>0<><>::
+dialouge.gd::GDScript::3796393972148132569::1775426868::0::1::::<>Node2D<><>0<>0<><>::
+icon.svg::CompressedTexture2D::8676701966104020127::1775426868::1775426957::1::::<><><>0<>0<>cdb6e974ca1bd488346c4fcb91f7a5b3<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+magical_rock.gd::GDScript::411159396329915852::1775426868::0::1::::<>Node2D<><>0<>0<><>::
+main_menu.gd::GDScript::7526067079933089363::1775426868::0::1::::<>Control<><>0<>0<><>::
+New_File.tres::Resource/DialogicStyle::8247289094410610027::1775426868::0::1::::<><><>0<>0<><>::uid://yivwmkfwrvfr::::res://addons/dialogic/Modules/DefaultLayoutParts/Base_Default/default_layout_base.gd<>uid://bwg6yncmh2cml::::res://addons/dialogic/Resources/dialogic_style_layer.gd<>uid://cn674foxwedqu::::res://addons/dialogic/Modules/DefaultLayoutParts/Layer_Input/full_advance_input_layer.tscn<>uid://by6waso0mjpjp::::res://addons/dialogic/Modules/DefaultLayoutParts/Layer_SpeakerPortraitTextbox/textbox_with_speaker_portrait.tscn<>uid://dsbwnp5hegnu3::::res://addons/dialogic/Modules/DefaultLayoutParts/Layer_Glossary/glossary_popup_layer.tscn<>uid://dhk6j6eb6e3q::::res://addons/dialogic/Modules/DefaultLayoutParts/Layer_VN_Choices/vn_choice_layer.tscn<>uid://lx24i8fl6uo::::res://addons/dialogic/Modules/DefaultLayoutParts/Layer_History/history_layer.tscn<>uid://dv08k6ljua6fm::::res://addons/dialogic/Resources/dialogic_style.gd
+README.md::TextFile::-1::1775426868::0::1::::<><><>0<>0<><>::
+::res://addons/::1775426868
+::res://anomaly_2025-11-05_03-57-42/::1775426868
+::res://Assets/::1775426868
+::res://Assets/Fonts/::1775426868
+hud.tres::LabelSettings::8445866626588931801::1775426868::0::1::::<><><>0<>0<><>::uid://b0fmtp3xi1nub::::res://Assets/Fonts/Kenney Mini Square.ttf
+Kenney Blocks.ttf::FontFile::6594404741502744177::1775426868::1775426957::1::::<><><>0<>0<>883f7e7ae178b005e6ca06cae48ec767<>res://.godot/imported/Kenney Blocks.ttf-3bed01be33226837caf3b2f41c55de49.fontdata::
+Kenney Future Narrow.ttf::FontFile::8407893717240130716::1775426868::1775426957::1::::<><><>0<>0<>98c126fadfae617b46368e531f3e2d45<>res://.godot/imported/Kenney Future Narrow.ttf-3f53a644185192f168d89198a945bc9a.fontdata::
+Kenney Future.ttf::FontFile::4871959035939223176::1775426868::1775426957::1::::<><><>0<>0<>6d952d2316ae171d3dbec578c5276a23<>res://.godot/imported/Kenney Future.ttf-2382baec0bc196751f90a9778c5153ac.fontdata::
+Kenney High Square.ttf::FontFile::5200473308359315765::1775426868::1775426957::1::::<><><>0<>0<>8234e399ea7bc27ac63665f8605e76a9<>res://.godot/imported/Kenney High Square.ttf-29859efae61ad3f8fcf0161b812f5a02.fontdata::
+Kenney High.ttf::FontFile::6483299837629066159::1775426868::1775426957::1::::<><><>0<>0<>76d058927c3826350eca7b098b15fa3a<>res://.godot/imported/Kenney High.ttf-bac7c30135f7232e59d08e1c8e412cc0.fontdata::
+Kenney Mini Square Mono.ttf::FontFile::4077824593331022380::1775426868::1775426957::1::::<><><>0<>0<>30c205010c81fcc1ac0d0ad1461444c2<>res://.godot/imported/Kenney Mini Square Mono.ttf-682f467c37a3f82a1f9387156db84453.fontdata::
+Kenney Mini Square.ttf::FontFile::4152227029573118989::1775426868::1775426957::1::::<><><>0<>0<>ea2a3b994b84c8e8db99f01cd73b20a6<>res://.godot/imported/Kenney Mini Square.ttf-c8d44df2bfab25383e1c045f388458d6.fontdata::
+Kenney Mini.ttf::FontFile::7443106946193185298::1775426868::1775426957::1::::<><><>0<>0<>872341ace8c7fd4edb0ed14485763d62<>res://.godot/imported/Kenney Mini.ttf-42e2f447af54784961ef15dcad633ad6.fontdata::
+Kenney Pixel Square.ttf::FontFile::6075035618100803282::1775426868::1775426957::1::::<><><>0<>0<>93c0e3431a38924273fadd464d61e3da<>res://.godot/imported/Kenney Pixel Square.ttf-8dc0bc736359391c2f3438e1ead51891.fontdata::
+Kenney Pixel.ttf::FontFile::4992013817170649244::1775426868::1775426957::1::::<><><>0<>0<>55cf897d60d9192fa73ec2f166a2e252<>res://.godot/imported/Kenney Pixel.ttf-3ea0b130f9506777e47ca30221d8aed9.fontdata::
+Kenney Rocket Square.ttf::FontFile::565012105639875620::1775426868::1775426957::1::::<><><>0<>0<>833b354512e6af9ce372539a5655c175<>res://.godot/imported/Kenney Rocket Square.ttf-622c0bdc4047dde26213540da385b0aa.fontdata::
+Kenney Rocket.ttf::FontFile::3697168090686927355::1775426868::1775426957::1::::<><><>0<>0<>b4059e8c26468e61899cfdb9c21769d9<>res://.godot/imported/Kenney Rocket.ttf-e85a3db9f30dd1d6be1a5a9e060404ba.fontdata::
+::res://Assets/Scenes/::1775426868
+bullets.tscn::PackedScene::647909136784805515::1775426868::0::1::::<><><>0<>0<><>::uid://diri3iem8uaae::::res://bullets.gd<>uid://44u8alnlhwiw::::res://Assets/Sprites/bullet.png
+dead_scene....tscn::PackedScene::2260694399049272315::1775426868::0::1::::<><><>0<>0<><>::uid://b58eyewaqs762::::res://Assets/Scripts/dead_scene....gd<>uid://csfedellsh5gy::::res://parallax/dff.webp<>uid://dtd2epevd735o::::res://Assets/Sprites/GameOver.wav<>uid://chk7nvwyu8yd0::::res://Assets/Scripts/gameover.gd
+dialouge.tscn::PackedScene::8892875924303261361::1775426868::0::1::::<><><>0<>0<><>::uid://budab3q25t2l6::::res://dialouge.gd
+enemy.tscn::PackedScene::781721734016828242::1775426868::0::1::::<><><>0<>0<><>::uid://pdj7axj5w3le::::res://Assets/Scripts/enemy.gd<>uid://b28vfmiussnvf::::res://Assets/Sprites/enemy_1.png<>uid://df6dil86vde2o::::res://Assets/Scenes/killzone.tscn
+energycell.tscn::PackedScene::7347176786792375514::1775426868::0::1::::<><><>0<>0<><>::uid://wmo5i1s165ws::::res://Assets/Scripts/energycell.gd<>uid://bmwcakyripy3v::::res://Assets/Sprites/energy_cell.png<>uid://cs717w4tiv1fw::::res://Assets/Sprites/Alert6.wav
+game.gd::GDScript::809822276462174163::1775426868::0::1::::<>Node<><>0<>0<><>::
+game_play.tscn::PackedScene::4234641648159968241::1775426868::0::1::::<><><>0<>0<><>::uid://dn6om0g64xo7v::::res://Assets/Scenes/Player.tscn<>uid://glfr58622t5f::::res://Assets/Scenes/UI/hud.tscn<>uid://cqcmd7mmfwsyf::::res://Assets/Scripts/game_play.gd
+killzone.tscn::PackedScene::7574399047146938684::1775426868::0::1::::<><><>0<>0<><>::uid://dk25mgc7rqxty::::res://Assets/Scripts/killzone.gd
+magical_rock.tscn::PackedScene::8246421657416170695::1775426868::0::1::::<><><>0<>0<><>::uid://f4fy841cpd6k::::res://magical_rock.gd<>uid://dff2ucrfpwu16::::res://Assets/Sprites/magicalahhrocck.png
+main_menu.gd::GDScript::3509094122302834672::1775426868::0::1::::<>MainMenu<><>0<>0<><>::
+moving_platform.tscn::PackedScene::5309016578319567455::1775426868::0::1::::<><><>0<>0<><>::uid://btbnliobhtrdn::::res://Assets/Sprites/platform1_large.png<>uid://khl8kodl8mxj::::res://Assets/Scripts/moving_platform.gd
+music_manager.tscn::PackedScene::4566507234946385886::1775426868::0::1::::<><><>0<>0<><>::uid://idp4ma2gbvnq::::res://Assets/Sprites/scary-horror-dark-music-385468.mp3<>uid://bwhqr2bigssaw::::res://Assets/Scripts/music_manager.gd<>uid://b5e02rwch3b0v::::res://Assets/Sprites/Menu5.wav
+Player.tscn::PackedScene::8136585519975919733::1775426868::0::1::::<><><>0<>0<><>::uid://d2twas6sbh6jg::::res://Assets/Sprites/player.png<>uid://b66akeollmaa6::::res://Assets/Scripts/player_Controller.gd<>uid://bjjge1dfm136v::::res://Assets/Scripts/player_animator.gd<>uid://ti55pm1f4bxb::::res://Assets/Sprites/Jump3.wav<>uid://b51qfypvg2go8::::res://Assets/Sprites/Bounce.wav<>uid://dpqvmia0c3jpf::::res://Assets/Scenes/magical_rock.tscn
+portal.tscn::PackedScene::5239213399960624325::1775426868::0::1::::<><><>0<>0<><>::uid://b77gyw0pb7g38::::res://Assets/Sprites/portal.png<>uid://13mkihijiii3::::res://Assets/Scripts/portal.gd
+templatearea.tscn::PackedScene::1241808026059706444::1775426868::0::1::::<><><>0<>0<><>::uid://ntb0befljsre::::res://Assets/Sprites/tiles_1.png<>uid://cgv6cxunrwpqj::::res://Assets/Scenes/portal.tscn<>uid://df6dil86vde2o::::res://Assets/Scenes/killzone.tscn
+::res://Assets/Scenes/area/::1775426868
+area_1.tscn::PackedScene::3502924234487700477::1775426868::0::1::::<><><>0<>0<><>::uid://rxsnqwhbnw2g::::res://Assets/Scenes/templatearea.tscn<>uid://chvyyy4ivmsix::::res://Assets/Scenes/moving_platform.tscn<>uid://dvvnoqymx78s8::::res://parallax/parallax-01.png<>uid://dn6om0g64xo7v::::res://Assets/Scenes/Player.tscn<>uid://dehk5j3b5rnyr::::res://parallax/parallax-02.png<>uid://dcxa6tbv46gxm::::res://Assets/Scenes/energycell.tscn<>uid://bjwcn60ns5ag7::::res://parallax/parallax-03.png<>uid://b3bd626mmyexn::::res://parallax/OIP (1).webp<>uid://7x1nm21rnkre::::res://parallax/parallax-04.png<>uid://lew3whm4slpi::::res://Assets/Scenes/enemy.tscn<>uid://cld2biv7w4rxi::::res://Assets/Scenes/area/parallax_2d_2.gd
+area_2.tscn::PackedScene::4034972595346192648::1775426868::0::1::::<><><>0<>0<><>::uid://bp53wd2xkupof::::res://Assets/Scenes/area/area_1.tscn
+main_menu.tscn::PackedScene::8622838774750967435::1775426868::0::1::::<><><>0<>0<><>::uid://dfhxhwmu0tt76::::res://main_menu.gd<>uid://c101t0gfyb3xu::::res://Assets/Sprites/pixil-frame-0 (3).png
+parallax_2d_2.gd::GDScript::5552753379377524194::1775426868::0::1::::<>Parallax2D<><>0<>0<><>::
+::res://Assets/Scenes/UI/::1775426868
+hud.tscn::PackedScene::444176788707780853::1775426868::0::1::::<><><>0<>0<><>::uid://bmwcakyripy3v::::res://Assets/Sprites/energy_cell.png<>uid://bcq3e8cnwts3a::::res://Assets/Scripts/hud.gd<>uid://dsligo6r2m31f::::res://Assets/Fonts/hud.tres<>uid://ct5riqy0r27x1::::res://Assets/Scripts/pause.gd<>uid://debq5b34ickq1::::res://Assets/Fonts/Kenney Mini.ttf
+::res://Assets/Scripts/::1775426868
+dead_scene....gd::GDScript::4560496429844053193::1775426868::0::1::::<>Control<><>0<>0<><>::
+enemy.gd::GDScript::1059629422152927834::1775426868::0::1::::<>Node2D<><>0<>0<><>::
+energycell.gd::GDScript::1569831166006859342::1775426868::0::1::::<>Area2D<><>0<>0<><>::
+gameover.gd::GDScript::5286774347576869031::1775426868::0::1::::<>AudioStreamPlayer2D<><>0<>0<><>::
+game_manager.gd::GDScript::5279374422177769118::1775426868::0::1::::<>Node<><>0<>0<><>::
+game_play.gd::GDScript::5900727282235402749::1775426868::0::1::::<>Node2D<><>0<>0<><>::
+hud.gd::GDScript::2561537370988194840::1775426868::0::1::::HUD<>Control<><>0<>0<><>::
+killzone.gd::GDScript::7918731945836110730::1775426868::0::1::::<>Area2D<><>0<>0<><>::
+moving_platform.gd::GDScript::717066445791115871::1775426868::0::1::::MovingPlatform<>PathFollow2D<><>0<>0<><>::
+music_manager.gd::GDScript::3946029138436366606::1775426868::0::1::::<>Node<><>0<>0<><>::
+pause.gd::GDScript::6169408082967490352::1775426868::0::1::::<>Node<><>0<>0<><>::
+player_animator.gd::GDScript::3037072491839934355::1775426868::0::1::::<>Node2D<><>0<>0<><>::
+player_Controller.gd::GDScript::4626288637022630415::1775426868::0::1::::PlayerController<>CharacterBody2D<><>0<>0<><>::
+portal.gd::GDScript::1883459404931028700::1775426868::0::1::::portal<>Area2D<><>0<>0<><>::
+::res://Assets/Sprites/::1775426957
+6302795345481633101.jpg::CompressedTexture2D::3017302556123316562::1775426869::1775426958::1::::<><><>0<>0<>c8b0c3fc869c818195ded73e5092f618<>res://.godot/imported/6302795345481633101.jpg-1361d7c9471a39c0798bbd70dc9cf905.ctex::
+Alert6.wav::AudioStreamWAV::6103937629405433200::1775426869::1775426958::1::::<><><>0<>0<>549b90467bd1cd3b72e2dd9cd920f798<>res://.godot/imported/Alert6.wav-492793eaacabe8bfb8e81e9d8982e3d2.sample::
+Bounce.wav::AudioStreamWAV::4546741499989114925::1775426869::1775426958::1::::<><><>0<>0<>cfce6722174a2e03b4e4ad8ddf0a8259<>res://.godot/imported/Bounce.wav-fb090d601e3e6db2de2b22806943589b.sample::
+bullet.png::CompressedTexture2D::2096616709023373126::1775426869::1775426957::1::::<><><>0<>0<>dfb18b73261767402bcddebcb8e97beb<>res://.godot/imported/bullet.png-01b797d76f64f0a3fea939dd04a7ef5b.ctex::
+caitlin-morton-img-0158.jpg::CompressedTexture2D::8571073761446261973::1775426869::1775426958::1::::<><><>0<>0<>96884235770da2d3b674daad866d3f28<>res://.godot/imported/caitlin-morton-img-0158.jpg-679b90837e2646222a1c1b98b857ad87.ctex::
+Cancel2.wav::AudioStreamWAV::6129178022036844377::1775426869::1775426958::1::::<><><>0<>0<>42c44a6e14813a85447503012b4a8d1b<>res://.godot/imported/Cancel2.wav-d809851f989714352c257f9010df37b9.sample::
+default_bus_layout.tres::AudioBusLayout::7640188354599114784::1775426869::0::1::::<><><>0<>0<><>::
+enemy_1.png::CompressedTexture2D::4350928557193691059::1775426869::1775426958::1::::<><><>0<>0<>eb8f2796f18d515a5f646e339d3f8d8f<>res://.godot/imported/enemy_1.png-9300168548d6e7c6dd08bee358e19723.ctex::
+energy_cell.png::CompressedTexture2D::3274225115016856261::1775426869::1775426958::1::::<><><>0<>0<>1fc26cd024e437e8ba4beecec48a6004<>res://.godot/imported/energy_cell.png-49b1550e7ad59049450360646dcdc815.ctex::
+GameOver.wav::AudioStreamWAV::8500690510433325770::1775426869::1775426958::1::::<><><>0<>0<>6fbbca8f8736d0e99bd95bbbc7a3b8c8<>res://.godot/imported/GameOver.wav-0f049e4447a9ad67aae7e64d9fcf10e1.sample::
+Heart2.png::CompressedTexture2D::5256203746149701378::1775426869::1775426958::1::::<><><>0<>0<>279b561e1cc72b0682e13c725b31cbd5<>res://.godot/imported/Heart2.png-29e14d48955eb7fb85dea8b2580257e1.ctex::
+Heart3.png::CompressedTexture2D::1709057607656685173::1775426869::1775426958::1::::<><><>0<>0<>53c886a7d88d7fdb919131f5df214915<>res://.godot/imported/Heart3.png-ffbc575c022923cbbabea847bc44dc76.ctex::
+Heart.png::CompressedTexture2D::1619326827792524613::1775426869::1775426958::1::::<><><>0<>0<>688b3708ca35576bb299ac224b33fbdc<>res://.godot/imported/Heart.png-fd0616a0f8ab6880937355b3dbb88149.ctex::
+IconHeart.png::CompressedTexture2D::8875572917070636147::1775426869::1775426958::1::::<><><>0<>0<>d5c14fe5d9f1651de11543158d61efc0<>res://.godot/imported/IconHeart.png-1544659b6067c38859eed83f44e05072.ctex::
+Jump3.wav::AudioStreamWAV::1351978942332283915::1775426869::1775426958::1::::<><><>0<>0<>142b18fc442d6879eb794b77a103a69e<>res://.godot/imported/Jump3.wav-e4f6012e6803966bc2f0b5020bdda6cf.sample::
+LifeBarMiniProgress.png::CompressedTexture2D::3304215038685012659::1775426869::1775426958::1::::<><><>0<>0<>65d961ef40d97bdb119c7103e783d703<>res://.godot/imported/LifeBarMiniProgress.png-cba9740273d3a122cbdd37f3f6c0ceb1.ctex::
+LifeBarMiniUnder.png::CompressedTexture2D::480155231624415490::1775426869::1775426958::1::::<><><>0<>0<>2ecd39a08bfd7285bc750135bd5078fb<>res://.godot/imported/LifeBarMiniUnder.png-336bf7cdf0c8017017a60e36959b2127.ctex::
+magicalahhrocck.png::CompressedTexture2D::7522203364279042659::1775426869::1775426958::1::::<><><>0<>0<>663407de6e2963d255b96b1ed6e6b6c8<>res://.godot/imported/magicalahhrocck.png-7301a41fb2a6e5866610003dc6395b41.ctex::
+Menu5.wav::AudioStreamWAV::4501910572088882811::1775426869::1775426957::1::::<><><>0<>0<>df6a077ffa4477f51bbab58647bc71b6<>res://.godot/imported/Menu5.wav-ccf7e3b85188562e0e3507441a494654.sample::
+pixil-frame-0 (3).png::CompressedTexture2D::6650974640334561338::1775426869::1775426957::1::::<><><>0<>0<>3fc6e2eeff854dd6898c9f3d481db6fa<>res://.godot/imported/pixil-frame-0 (3).png-cadf98fa20d98cd2c92a07d96e079169.ctex::
+platform1_large.png::CompressedTexture2D::3722882497078313311::1775426869::1775426957::1::::<><><>0<>0<>93f864932b260020cc8e65a3e8833fe0<>res://.godot/imported/platform1_large.png-ab9f2edc2ca1b53cfa9cc14e8ba10afa.ctex::
+player.png::CompressedTexture2D::9094920774602900220::1775426869::1775426957::1::::<><><>0<>0<>07e0cfccda5b83078b91bfe1356e2a6e<>res://.godot/imported/player.png-7c09656d9ce490aabfa1a9222d99cb2e.ctex::
+portal.png::CompressedTexture2D::4698932124068313377::1775426869::1775426957::1::::<><><>0<>0<>459e393239771b3c5ae7493b0bb60cf9<>res://.godot/imported/portal.png-90664bc9fe17788cb41bd2481cacce24.ctex::
+scary-horror-dark-music-385468.mp3::AudioStreamMP3::568667056796217574::1775426869::1775426957::1::::<><><>0<>0<>e57c630276dd2f1125dde9e86f53fbad<>res://.godot/imported/scary-horror-dark-music-385468.mp3-a0c728bc93052d51d236b51aaa7170b6.mp3str::
+tiles_1.png::CompressedTexture2D::951783565406765350::1775426869::1775426957::1::::<><><>0<>0<>b5fc14e7960b7aeb97543eb398209ad1<>res://.godot/imported/tiles_1.png-caae9e096ed63b671bb0775098168e12.ctex::
+weapon.png::CompressedTexture2D::3009307299984105693::1775426869::1775426957::1::::<><><>0<>0<>e9af7dd532c029aa3a47b631ef0a3c85<>res://.godot/imported/weapon.png-82110ab50b04ae5b385b38d1d613d1a0.ctex::
+::res://parallax/::1775426922
+dff.webp::CompressedTexture2D::6046810894604267348::1775426922::1775426957::1::::<><><>0<>0<>3067d698c57bb30427761d1d67ad136f<>res://.godot/imported/dff.webp-d5ca5be65a6d6b7cb1457d903072787b.ctex::
+OIP (1).webp::CompressedTexture2D::4354011660483019371::1775426922::1775426957::1::::<><><>0<>0<>33ea1041563fa32f2b7b2f09dfbcb49f<>res://.godot/imported/OIP (1).webp-8a8f375054bdc1961e53de66787a5de6.ctex::
+parallax-00.png::CompressedTexture2D::4766094837182475159::1775426922::1775426957::1::::<><><>0<>0<>802b0be93c936fc75332c055bf9ebb69<>res://.godot/imported/parallax-00.png-08739d5a601146b158c5683ec8a7d85a.ctex::
+parallax-01.png::CompressedTexture2D::8677394900360036729::1775426922::1775426957::1::::<><><>0<>0<>84890ef86196592641464d0fd4c9925b<>res://.godot/imported/parallax-01.png-fe375ab5044589a31aacab12b74dd03a.ctex::
+parallax-02.png::CompressedTexture2D::7455129329705547133::1775426922::1775426958::1::::<><><>0<>0<>af617ea8b5d5a6062f3c107a25980c24<>res://.godot/imported/parallax-02.png-0b8a0ece143d5f19c7e94af8ec9100c5.ctex::
+parallax-03.png::CompressedTexture2D::3063682903790862940::1775426922::1775426958::1::::<><><>0<>0<>4c153abc3dd806db28b343dc4fb71ca3<>res://.godot/imported/parallax-03.png-75a54c1334fe0bbc68670da3afca6725.ctex::
+parallax-04.png::CompressedTexture2D::2295126215087585638::1775426922::1775426958::1::::<><><>0<>0<>eae8805083ea4d358660b5746682e753<>res://.godot/imported/parallax-04.png-eaa4f6482d5c6457b58e46335be8e62a.ctex::
+::res://style/::1775426925
+hhy.tres::Resource/DialogicStyle::8154261078898323355::1775426925::0::1::::<><><>0<>0<><>::uid://cqpb3ie51rwl5::::res://addons/dialogic/Modules/DefaultLayoutParts/Base_Default/default_layout_base.tscn<>uid://bwg6yncmh2cml::::res://addons/dialogic/Resources/dialogic_style_layer.gd<>res://style/InputCatcher/custom_input_catcher.tscn<>uid://by6waso0mjpjp::::res://addons/dialogic/Modules/DefaultLayoutParts/Layer_SpeakerPortraitTextbox/textbox_with_speaker_portrait.tscn<>uid://dsbwnp5hegnu3::::res://addons/dialogic/Modules/DefaultLayoutParts/Layer_Glossary/glossary_popup_layer.tscn<>uid://dhk6j6eb6e3q::::res://addons/dialogic/Modules/DefaultLayoutParts/Layer_VN_Choices/vn_choice_layer.tscn<>uid://cvgf4c6gg0tsy::::res://addons/dialogic/Modules/DefaultLayoutParts/Layer_TextInput/text_input_layer.tscn<>uid://lx24i8fl6uo::::res://addons/dialogic/Modules/DefaultLayoutParts/Layer_History/history_layer.tscn<>uid://dv08k6ljua6fm::::res://addons/dialogic/Resources/dialogic_style.gd
+pixil-frame-0 (2).png::CompressedTexture2D::8865928135610787967::1775426925::1775426957::1::::<><><>0<>0<>3113cb5f78f81fd53ce76243018beaa3<>res://.godot/imported/pixil-frame-0 (2).png-06bc247c2529cafe890eeff0eeb6ecad.ctex::
+pixil-frame-0.png::CompressedTexture2D::2326331624246457963::1775426925::1775426957::1::::<><><>0<>0<>64c23685b7255976a407d9c9b4d66aa1<>res://.godot/imported/pixil-frame-0.png-6fde6294451df48871972b76ad6cd06c.ctex::
+::res://style/CustomBro/::1775426925
+custom_bro.tscn::PackedScene::4118979706773609350::1775426925::0::1::::<><><>0<>0<><>::uid://yivwmkfwrvfr::::res://addons/dialogic/Modules/DefaultLayoutParts/Base_Default/default_layout_base.gd<>uid://c1k5m0w3r40xf::::res://addons/dialogic/Modules/DefaultLayoutParts/Layer_FullBackground/full_background_layer.tscn<>uid://bqdylb4maacf0::::res://addons/dialogic/Modules/DefaultLayoutParts/Layer_FullBackground/full_background_layer.gd<>uid://cn674foxwedqu::::res://addons/dialogic/Modules/DefaultLayoutParts/Layer_Input/full_advance_input_layer.tscn<>uid://dwml743wmb7mn::::res://addons/dialogic/Modules/DefaultLayoutParts/Layer_Input/full_advance_input_layer.gd<>uid://by6waso0mjpjp::::res://addons/dialogic/Modules/DefaultLayoutParts/Layer_SpeakerPortraitTextbox/textbox_with_speaker_portrait.tscn<>uid://bk84r61kckpxa::::res://addons/dialogic/Modules/DefaultLayoutParts/Layer_SpeakerPortraitTextbox/speaker_portrait_textbox_layer.gd<>uid://dsbwnp5hegnu3::::res://addons/dialogic/Modules/DefaultLayoutParts/Layer_Glossary/glossary_popup_layer.tscn<>uid://o2cnjam8bomr::::res://addons/dialogic/Modules/DefaultLayoutParts/Layer_Glossary/glossary_popup_layer.gd<>uid://dhk6j6eb6e3q::::res://addons/dialogic/Modules/DefaultLayoutParts/Layer_VN_Choices/vn_choice_layer.tscn<>uid://ij0qm2ew6plv::::res://addons/dialogic/Modules/DefaultLayoutParts/Layer_VN_Choices/vn_choice_layer.gd<>uid://cvgf4c6gg0tsy::::res://addons/dialogic/Modules/DefaultLayoutParts/Layer_TextInput/text_input_layer.tscn<>uid://cjdvjwjrj86sj::::res://addons/dialogic/Modules/DefaultLayoutParts/Layer_TextInput/text_input_layer.gd<>uid://lx24i8fl6uo::::res://addons/dialogic/Modules/DefaultLayoutParts/Layer_History/history_layer.tscn<>uid://gv8mqbjor5nu::::res://addons/dialogic/Modules/DefaultLayoutParts/Layer_History/history_layer.gd<>uid://cuoywrmvda1yg::::res://addons/dialogic/Modules/DefaultLayoutParts/Layer_History/example_history_item.tscn
+default_layout_base.gd::GDScript::2429631008129034965::1775426925::0::1::::<>DialogicLayoutBase<><>0<>1<><>::
+::res://style/CustomHhy/::1775426925
+custom_hhy.tscn::PackedScene::3649548598672624367::1775426925::0::1::::<><><>0<>0<><>::uid://yivwmkfwrvfr::::res://addons/dialogic/Modules/DefaultLayoutParts/Base_Default/default_layout_base.gd<>uid://c1k5m0w3r40xf::::res://addons/dialogic/Modules/DefaultLayoutParts/Layer_FullBackground/full_background_layer.tscn<>uid://bqdylb4maacf0::::res://addons/dialogic/Modules/DefaultLayoutParts/Layer_FullBackground/full_background_layer.gd<>uid://cn674foxwedqu::::res://addons/dialogic/Modules/DefaultLayoutParts/Layer_Input/full_advance_input_layer.tscn<>uid://dwml743wmb7mn::::res://addons/dialogic/Modules/DefaultLayoutParts/Layer_Input/full_advance_input_layer.gd<>uid://by6waso0mjpjp::::res://addons/dialogic/Modules/DefaultLayoutParts/Layer_SpeakerPortraitTextbox/textbox_with_speaker_portrait.tscn<>uid://bk84r61kckpxa::::res://addons/dialogic/Modules/DefaultLayoutParts/Layer_SpeakerPortraitTextbox/speaker_portrait_textbox_layer.gd<>uid://dsbwnp5hegnu3::::res://addons/dialogic/Modules/DefaultLayoutParts/Layer_Glossary/glossary_popup_layer.tscn<>uid://o2cnjam8bomr::::res://addons/dialogic/Modules/DefaultLayoutParts/Layer_Glossary/glossary_popup_layer.gd<>uid://dhk6j6eb6e3q::::res://addons/dialogic/Modules/DefaultLayoutParts/Layer_VN_Choices/vn_choice_layer.tscn<>uid://ij0qm2ew6plv::::res://addons/dialogic/Modules/DefaultLayoutParts/Layer_VN_Choices/vn_choice_layer.gd<>uid://cvgf4c6gg0tsy::::res://addons/dialogic/Modules/DefaultLayoutParts/Layer_TextInput/text_input_layer.tscn<>uid://cjdvjwjrj86sj::::res://addons/dialogic/Modules/DefaultLayoutParts/Layer_TextInput/text_input_layer.gd<>uid://lx24i8fl6uo::::res://addons/dialogic/Modules/DefaultLayoutParts/Layer_History/history_layer.tscn<>uid://gv8mqbjor5nu::::res://addons/dialogic/Modules/DefaultLayoutParts/Layer_History/history_layer.gd<>uid://cuoywrmvda1yg::::res://addons/dialogic/Modules/DefaultLayoutParts/Layer_History/example_history_item.tscn
+default_layout_base.gd::GDScript::5733084876042220751::1775426925::0::1::::<>DialogicLayoutBase<><>0<>1<><>::
+::res://style/DefaultLayoutBase/::1775426925
+custom_default_layout_base.tscn::PackedScene::4122768948339471138::1775426925::0::1::::<><><>0<>0<><>::uid://yivwmkfwrvfr::::res://addons/dialogic/Modules/DefaultLayoutParts/Base_Default/default_layout_base.gd
+default_layout_base.gd::GDScript::4727426970413179919::1775426925::0::1::::<>DialogicLayoutBase<><>0<>1<><>::
+::res://style/FullBackground/::1775426925
+custom_full_background.tscn::PackedScene::6555819717134786952::1775426925::0::1::::<><><>0<>0<><>::uid://bqdylb4maacf0::::res://addons/dialogic/Modules/DefaultLayoutParts/Layer_FullBackground/full_background_layer.gd<>uid://oxcjhq2817c7::::res://addons/dialogic/Modules/Background/node_background_holder.gd
+full_background_layer.gd::GDScript::2161220305074031563::1775426925::0::1::::<>DialogicLayoutLayer<><>0<>1<><>::
+::res://style/InputCatcher/::1775426925
+custom_input_catcher.tscn::PackedScene::-1::1775426925::0::1::::<><><>0<>0<><>::uid://dwml743wmb7mn::::res://style/InputCatcher/full_advance_input_layer.gd<>uid://ctog34kdg222q::::res://addons/dialogic/Modules/Text/node_input.gd
+full_advance_input_layer.gd::GDScript::2505682334993370379::1775426925::0::1::::<>DialogicLayoutLayer<><>0<>1<><>::
+::res://style/TextboxWithPortrait/::1775426925
+custom_textbox_with_portrait_.tscn::PackedScene::6763266654778447715::1775426925::0::1::::<><><>0<>0<><>::uid://d0ptqnbudhkyj::::res://addons/dialogic/Modules/Character/node_portrait_container.gd<>uid://bk84r61kckpxa::::res://addons/dialogic/Modules/DefaultLayoutParts/Layer_SpeakerPortraitTextbox/speaker_portrait_textbox_layer.gd<>uid://bak74s0kcr0ao::::res://addons/dialogic/Modules/Text/node_name_label.gd<>uid://drhfq6rmdeuri::::res://addons/dialogic/Modules/Text/node_dialog_text.gd<>uid://b7vepl7p7lxnk::::res://style/pixil-frame-0.png.dch<>uid://dpv2dfiv5dhmr::::res://addons/dialogic/Modules/Text/node_type_sound.gd
+speaker_portrait_textbox_layer.gd::GDScript::4919721748919464276::1775426925::0::1::::<>DialogicLayoutLayer<><>0<>1<><>::
+::res://Tests/::1775426925
+::res://Tests/Resources/::1775426925
+::res://Tests/Unit/::1775426925
+glossary_resource_test.gd::GDScript::4789277310867121619::1775426925::0::1::::<>GdUnitTestSuite<><>0<>0<><>::
+guess_special_resource_test.gd::GDScript::692974598175316512::1775426925::0::1::::<>GdUnitTestSuite<><>0<>0<><>::
+subsystem_history_test.gd::GDScript::8975422876201836563::1775426925::0::1::::<>GdUnitTestSuite<><>0<>0<><>::
+subsystem_text_test.gd::GDScript::552839755936533506::1775426925::0::1::::<>GdUnitTestSuite<><>0<>0<><>::
+test_auto_advance.gd::GDScript::1676672567644605224::1775426925::0::1::::<>GdUnitTestSuite<><>0<>0<><>::
+test_example.gd::GDScript::2739123166881111699::1775426925::0::1::::GdUnitExampleTest<>GdUnitTestSuite<><>0<>0<><>::
